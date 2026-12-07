@@ -1,6 +1,6 @@
 # Backlog triển khai
 
-Phương phụ trách thiết kế nghiên cứu, mô hình, quyết định kỹ thuật và bản thảo cuối. Kỳ phụ trách nguồn dữ liệu, cohort, đối chứng và phân tích mô tả. Thuỷ phụ trách kiểm thử, đồng thời tự thực hiện một phần nghiên cứu gồm rà mã bảng hỏi và viết kết quả kiểm tra độ thiếu.
+Phương phụ trách thiết kế nghiên cứu, mô hình, quyết định kỹ thuật và bản thảo cuối. Kỳ phụ trách nguồn dữ liệu, cohort, đối chứng và phân tích mô tả. Thuỷ phụ trách kiểm thử, đồng thời tự thực hiện một phần nghiên cứu gồm rà mã bảng hỏi và viết kết quả kiểm tra độ thiếu
 
 Điểm là ước lượng khối lượng tương đối, gồm cả nghiệm thu đầu ra. Tổng 100 điểm, Phương 50, Kỳ 32, Thuỷ 18. Mỗi dòng có một người chịu trách nhiệm chính. Hạn tháng 12 thuộc năm 2026, các hạn tháng 01–04 thuộc năm 2027.
 

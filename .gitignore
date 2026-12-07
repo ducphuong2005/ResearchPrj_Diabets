@@ -1,0 +1,37 @@
+# Local source materials, patient data and intermediate tables
+/references/
+/diabetes.csv
+/data/
+/datasets/
+
+# Training outputs and local predictions
+/artifacts/
+/outputs/
+/runs/
+/checkpoints/
+*.keras
+*.h5
+*.pkl
+*.joblib
+
+# Python environments, bytecode and test/tool caches
+/venv/
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Local settings, credentials and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
+.idea/
+*.log
+~$*
